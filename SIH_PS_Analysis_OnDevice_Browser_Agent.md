@@ -141,7 +141,7 @@ In short: **"Computer-use agent, but the eyes stay local and blind spots are enf
 4. An **end-to-end demo task** (e.g., filling a form, navigating a website) completed by the agent.
 
 ### ⚠️ Where teams misinterpret the PS
-- **Treating this as "just build any browser AI agent."** The PS's actual grading weight (65% across accuracy/PII-recall/redaction-precision) shows the **privacy/redaction pipeline is the main deliverable**, not the agent's task-completion cleverness.
+- **Treating this as "just build any browser AI agent."** The PS's actual grading weight (90% across accuracy/PII-recall/redaction-precision) shows the **privacy/redaction pipeline is the main deliverable**, not the agent's task-completion cleverness.
 - **Doing only DOM-based redaction and skipping actual visual CV.** The PS explicitly says "local Vision Transformer (ViT) or equivalent computer vision model" — a pure DOM-scraping bot without any on-device vision model misses the core ask.
 - **Sending full unredacted screenshots to server "for now" and promising redaction later.** This violates the privacy-by-design requirement even during a demo — evaluators will test exactly this.
 - **Ignoring resource utilization** — teams often over-index on model accuracy and ignore that 20% of the score is literally about how light the client footprint is.
